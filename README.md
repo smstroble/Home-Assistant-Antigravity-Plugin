@@ -32,7 +32,7 @@
 2. Open **Plugins > Installed > Home Assistant** and configure the two prompted variables:
    - **`HA_HOST`**: Your Home Assistant hostname (and optional `:port`) **without** `https://` or a trailing slash — for example, `home.example.com` or `home.example.com:8123`.
    - **`HA_TOKEN`**: Your Home Assistant Long-Lived Access Token (stored securely as a secret).
-3. Enable the plugin. The `home-assistant` MCP server connects to `https://${HA_HOST}/api/mcp` with `Authorization: Bearer ${HA_TOKEN}`.
+3. Enable the plugin. The `ha` MCP server connects to `https://${HA_HOST}/api/mcp` with `Authorization: Bearer ${HA_TOKEN}`.
 
 ### Antigravity CLI
 

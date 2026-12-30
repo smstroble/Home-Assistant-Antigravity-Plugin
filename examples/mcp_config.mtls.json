@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "home-assistant-mtls": {
+    "ha-mtls": {
       "command": "python3",
       "args": [
         "${PLUGIN_ROOT}/scripts/ha_mcp_stdio.py"

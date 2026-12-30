@@ -7,7 +7,7 @@ description: Apply when querying, controlling, diagnosing, or configuring a Home
 
 Follow these rules whenever interacting with a Home Assistant instance:
 
-1. **Prefer the attached MCP server first.** When the plugin's `home-assistant` MCP server tools are available in the session, use them directly. Use the `home-assistant` skill CLI (`skills/home-assistant/scripts/ha_mcp.py`) when mutual TLS (mTLS), a custom CA bundle, explicit local HTTP, Remote Agent `HA_*` environment variables, or raw REST API endpoints (`/api/...`) are required.
+1. **Prefer the attached MCP server first.** When the plugin's `ha` MCP server tools are available in the session, use them directly. Use the `home-assistant` skill CLI (`skills/home-assistant/scripts/ha_mcp.py`) when mutual TLS (mTLS), a custom CA bundle, explicit local HTTP, Remote Agent `HA_*` environment variables, or raw REST API endpoints (`/api/...`) are required.
 2. **Fetch live state before answering.** Never guess device states, sensor readings, lock status, thermostat setpoints, or automation states. Read current state via live MCP tools, resources, or `GET /api/states/<entity_id>`.
 3. **Discover exact targets before acting.** Use search tools or live context to verify exact entity IDs, friendly names, areas, and available services before sending control or configuration calls.
 4. **Confirm high-impact or destructive actions.** Before acting, verify the exact target and ask for explicit user confirmation when the request is ambiguous or involves physical security or destructive changes, including:

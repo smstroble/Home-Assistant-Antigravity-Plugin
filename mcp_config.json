@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "home-assistant": {
+    "ha": {
       "url": "https://${HA_HOST}/api/mcp",
       "headers": {
         "Authorization": "Bearer ${HA_TOKEN}"

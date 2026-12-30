@@ -19,7 +19,7 @@ Operate any user-configured Home Assistant instance over standard HTTPS/Bearer a
 
 ## 1. Choose the Transport
 
-1. **Prefer the plugin's native `home-assistant` MCP server first.** When MCP tools are already connected in your session, call them directly without invoking the CLI.
+1. **Prefer the plugin's native `ha` MCP server first.** When MCP tools are already connected in your session, call them directly without invoking the CLI.
 2. **Use `scripts/ha_mcp.py` when:**
    - The instance requires **mTLS client certificates** or a **private/custom CA bundle**.
    - You are in a **Remote Agent / headless environment** where `HA_URL`, `HA_TOKEN`, and optional `HA_MTLS_*` variables are exported.
