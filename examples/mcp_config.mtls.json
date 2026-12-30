@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "home-assistant-mtls": {
+      "command": "python3",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/ha_mcp_stdio.py"
+      ],
+      "env": {
+        "HA_URL": "${HA_URL}",
+        "HA_TOKEN": "${HA_TOKEN}",
+        "HA_MTLS_CERT": "${HA_MTLS_CERT}",
+        "HA_MTLS_KEY": "${HA_MTLS_KEY}"
+      },
+      "variables": [
+        {
+          "name": "HA_URL",
+          "title": "Home Assistant Base URL",
+          "description": "Full base URL of your Home Assistant instance including https:// and without a trailing path (for example, https://home.example.com).",
+          "link": "https://www.home-assistant.io/integrations/mcp_server/"
+        },
+        {
+          "name": "HA_TOKEN",
+          "title": "Home Assistant Long-Lived Access Token",
+          "description": "Create one in Home Assistant under Profile > Security > Long-Lived Access Tokens.",
+          "link": "https://www.home-assistant.io/docs/authentication/#your-account-profile",
+          "secret": true
+        },
+        {
+          "name": "HA_MTLS_CERT",
+          "title": "mTLS Client Certificate (PEM or base64 PEM)",
+          "description": "Client certificate accepted by your reverse proxy or Cloudflare mTLS WAF policy. Supports raw PEM, base64-encoded PEM, or newline-escaped PEM.",
+          "secret": true
+        },
+        {
+          "name": "HA_MTLS_KEY",
+          "title": "mTLS Client Private Key (PEM or base64 PEM)",
+          "description": "Private key matching your mTLS client certificate. Loaded into memory and removed from temporary disk storage before any network request.",
+          "secret": true
+        }
+      ]
+    }
+  }
+}

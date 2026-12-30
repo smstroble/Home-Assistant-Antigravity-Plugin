@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "home-assistant",
+  "displayName": "Home Assistant",
+  "version": "1.0.0",
+  "description": "Control smart home devices, inspect sensors, debug automations, and manage Home Assistant via MCP and REST with optional mTLS support.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show which lights and switches are currently on across my home",
+    "List recent Home Assistant system log errors and active repair issues",
+    "Inspect my automations and trace the most recent run of any failing one"
+  ],
+  "author": {
+    "name": "smstroble",
+    "url": "https://github.com/smstroble"
+  },
+  "homepage": "https://github.com/smstroble/Home-Assistant-Antigravity-Plugin",
+  "repository": "https://github.com/smstroble/Home-Assistant-Antigravity-Plugin",
+  "license": "MIT",
+  "keywords": [
+    "home-assistant",
+    "smart-home",
+    "home-automation",
+    "iot",
+    "mcp",
+    "mtls",
+    "rest-api",
+    "assist"
+  ]
+}

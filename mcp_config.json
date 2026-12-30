@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "home-assistant": {
+      "url": "https://${HA_HOST}/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HA_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "HA_HOST",
+          "title": "Home Assistant Hostname",
+          "description": "Hostname (and optional :port) of your HTTPS Home Assistant instance, without https:// or a trailing slash (for example, home.example.com or home.example.com:8123).",
+          "link": "https://www.home-assistant.io/integrations/mcp_server/"
+        },
+        {
+          "name": "HA_TOKEN",
+          "title": "Home Assistant Long-Lived Access Token",
+          "description": "Create one in Home Assistant under Profile > Security > Long-Lived Access Tokens. The agent inherits this token's access scope.",
+          "link": "https://www.home-assistant.io/docs/authentication/#your-account-profile",
+          "secret": true
+        }
+      ]
+    }
+  }
+}

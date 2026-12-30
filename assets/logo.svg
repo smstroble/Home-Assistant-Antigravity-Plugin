@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">Smart Home Automation Control</title>
+  <!-- Outer rounded-square control tile (>=10% transparent margin on all four sides including stroke) -->
+  <rect
+    x="14"
+    y="14"
+    width="100"
+    height="100"
+    rx="23"
+    fill="#0F766E"
+    stroke="#14B8A6"
+    stroke-width="2"
+  />
+  <!-- Top toggle pill: ON state (high-contrast deep amber knob #B45309 on #CCFBF1, 4.46:1) -->
+  <rect x="29" y="31" width="70" height="23" rx="11.5" fill="#CCFBF1" />
+  <circle cx="87.5" cy="42.5" r="8.5" fill="#B45309" />
+  <!-- Bottom toggle pill: OFF/standby state (white knob on dark teal #115E59, ~7.6:1) -->
+  <rect
+    x="29"
+    y="63"
+    width="70"
+    height="23"
+    rx="11.5"
+    fill="#115E59"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+  />
+  <circle cx="40.5" cy="74.5" r="7.5" fill="#FFFFFF" />
+  <!-- Minimalist status/dimmer indicator bar -->
+  <rect x="35" y="96" width="23" height="5" rx="2.5" fill="#FBBF24" />
+  <rect x="62" y="96" width="15" height="5" rx="2.5" fill="#5EEAD4" />
+  <rect x="81" y="96" width="12" height="5" rx="2.5" fill="#134E4A" />
+</svg>
